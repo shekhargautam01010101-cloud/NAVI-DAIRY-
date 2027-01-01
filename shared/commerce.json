@@ -1,0 +1,9 @@
+{
+  "currency": "INR",
+  "deliveryFee": 40,
+  "freeDeliveryThreshold": 500,
+  "demoCoupons": {
+    "NIVA10": 10
+  },
+  "pricingNotice": "Launch-price placeholders — final commercial pricing to be confirmed."
+}
