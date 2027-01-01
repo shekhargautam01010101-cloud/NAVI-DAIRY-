@@ -1,0 +1,47 @@
+[
+  {
+    "id": "paneer-200",
+    "slug": "fresh-paneer-200g",
+    "name": "Fresh Paneer",
+    "weight": "200g",
+    "grams": 200,
+    "price": 80,
+    "image": "/images/paneer-200.svg",
+    "alt": "NIVA Fresh Paneer 200g concept packaging beside fresh paneer cubes",
+    "description": "A versatile fresh paneer concept for everyday meals, from quick lunches to slow Sunday curries.",
+    "ingredients": "Ingredients information to be confirmed by the manufacturer.",
+    "nutrition": "Nutritional information to be confirmed by the manufacturer.",
+    "storage": "Keep refrigerated. Follow the storage instructions on the final product pack.",
+    "inventory": 0
+  },
+  {
+    "id": "paneer-500",
+    "slug": "fresh-paneer-500g",
+    "name": "Fresh Paneer",
+    "weight": "500g",
+    "grams": 500,
+    "price": 190,
+    "image": "/images/paneer-500.svg",
+    "alt": "NIVA Fresh Paneer 500g concept packaging beside fresh paneer cubes",
+    "description": "A generous pack-size concept for family favourites and sharing around the table.",
+    "ingredients": "Ingredients information to be confirmed by the manufacturer.",
+    "nutrition": "Nutritional information to be confirmed by the manufacturer.",
+    "storage": "Keep refrigerated. Follow the storage instructions on the final product pack.",
+    "inventory": 0
+  },
+  {
+    "id": "paneer-1kg",
+    "slug": "fresh-paneer-1kg",
+    "name": "Fresh Paneer",
+    "weight": "1kg",
+    "grams": 1000,
+    "price": 360,
+    "image": "/images/paneer-1kg.svg",
+    "alt": "NIVA Fresh Paneer 1kg concept packaging beside fresh paneer cubes",
+    "description": "Our largest launch-price concept, made for big gatherings and kitchen creativity.",
+    "ingredients": "Ingredients information to be confirmed by the manufacturer.",
+    "nutrition": "Nutritional information to be confirmed by the manufacturer.",
+    "storage": "Keep refrigerated. Follow the storage instructions on the final product pack.",
+    "inventory": 0
+  }
+]

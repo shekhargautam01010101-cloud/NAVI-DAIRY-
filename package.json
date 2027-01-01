@@ -1,0 +1,14 @@
+{
+  "name": "niva-dairy-co",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NIVA Dairy Co. premium dairy storefront",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix frontend",
+    "test": "npm test --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

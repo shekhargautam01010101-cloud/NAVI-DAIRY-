@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">NIVA 200g fresh paneer concept pack</title>
+  <desc id="desc">An original illustrated concept mockup with paneer cubes, botanical details and a cream-and-forest-green pouch. Not a photograph of manufactured goods.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8f2e7"/><stop offset="1" stop-color="#e7d8bd"/></linearGradient>
+    <linearGradient id="pack" x2="1" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#eee5d3"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="20" stdDeviation="17" flood-color="#173c32" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="720" height="620" fill="url(#bg)"/>
+  <circle cx="563" cy="135" r="98" fill="#c5a46d" opacity=".14"/>
+  <path d="M66 470c65-72 129-97 200-71 66 23 112 78 175 67 71-12 121-87 218-67v221H66z" fill="#d9c9ad" opacity=".56"/>
+  <g filter="url(#shadow)" transform="translate(202 105) rotate(-4 150 220)">
+    <path d="M38 20h257l-10 392c-1 20-14 33-34 34H68c-20 0-33-13-34-33z" fill="url(#pack)" stroke="#d7ccb8" stroke-width="3"/>
+    <path d="M38 20h257l-4 107H41z" fill="#173c32"/>
+    <path d="M72 127h184v102H72z" fill="#f1e7d5"/>
+    <text x="164" y="82" text-anchor="middle" fill="#f4ebdd" font-family="Georgia,serif" font-size="42" letter-spacing="3">NIVA</text>
+    <text x="164" y="164" text-anchor="middle" fill="#173c32" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">DAIRY CO.</text>
+    <path d="M97 183c20-27 56-27 76 0 19-28 55-28 76 0" fill="none" stroke="#c5a46d" stroke-width="2"/>
+    <text x="164" y="278" text-anchor="middle" fill="#173c32" font-family="Georgia,serif" font-size="29">Fresh Paneer</text>
+    <text x="164" y="308" text-anchor="middle" fill="#68736a" font-family="Arial,sans-serif" font-size="15">PURELY GOOD. SIMPLY FRESH.</text>
+    <rect x="110" y="346" width="108" height="1" fill="#c5a46d"/>
+    <text x="164" y="377" text-anchor="middle" fill="#173c32" font-family="Arial,sans-serif" font-size="16">200 g · CONCEPT</text>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M431 413l76-28 75 28v91l-76 28-75-28z" fill="#fffdf5" stroke="#dfd5c3" stroke-width="3"/>
+    <path d="M507 385l75 28-76 28-75-28z" fill="#fffef8"/>
+    <path d="M507 441l75-28v91l-76 28z" fill="#f0e9da"/>
+    <path d="M431 413l76 28v91l-76-28z" fill="#faf6eb"/>
+    <path d="M530 354l62-22 60 22v73l-61 23-61-23z" fill="#fffdf5" stroke="#dfd5c3" stroke-width="3"/>
+    <path d="M592 332l60 22-61 23-61-23z" fill="#fffef8"/>
+    <path d="M592 377l60-23v73l-61 23z" fill="#f0e9da"/>
+    <path d="M530 354l61 23v73l-61-23z" fill="#faf6eb"/>
+  </g>
+  <text x="360" y="579" text-anchor="middle" fill="#66746a" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">ILLUSTRATED CONCEPT · NOT FINAL PACKAGING</text>
+</svg>

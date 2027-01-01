@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">NIVA 1kg fresh paneer concept pack</title>
+  <desc id="desc">An original illustrated concept mockup with paneer cubes and a larger forest-green and cream pouch. Not a photograph of manufactured goods.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f6efe2"/><stop offset="1" stop-color="#e2ceb0"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="21" stdDeviation="18" flood-color="#173c32" flood-opacity=".17"/></filter>
+  </defs>
+  <rect width="720" height="620" fill="url(#bg)"/>
+  <circle cx="551" cy="169" r="112" fill="#fff8eb" opacity=".62"/>
+  <path d="M0 467c87-36 162-56 250-4s162 38 231-2 149-35 239-6v165H0z" fill="#d3bea0" opacity=".66"/>
+  <g filter="url(#shadow)" transform="translate(184 42)">
+    <path d="M33 25h294l-10 482c-.5 24-19 39-44 39H79c-25 0-43-15-44-39z" fill="#fffdf7" stroke="#d6c9b3" stroke-width="3"/>
+    <path d="M33 25h294l-4 126H36z" fill="#173c32"/>
+    <path d="M36 151h287v9H36z" fill="#c5a46d"/>
+    <text x="180" y="109" text-anchor="middle" fill="#f4ebdd" font-family="Georgia,serif" font-size="49" letter-spacing="5">NIVA</text>
+    <text x="180" y="198" text-anchor="middle" fill="#173c32" font-family="Arial,sans-serif" font-size="15" letter-spacing="6">DAIRY CO.</text>
+    <path d="M107 225c20-31 63-31 73 0 19-32 62-32 73 0" fill="none" stroke="#c5a46d" stroke-width="2"/>
+    <text x="180" y="308" text-anchor="middle" fill="#173c32" font-family="Georgia,serif" font-size="36">Fresh Paneer</text>
+    <text x="180" y="347" text-anchor="middle" fill="#6d756c" font-family="Arial,sans-serif" font-size="15">A LITTLE MORE TO SHARE</text>
+    <path d="M88 382h184" stroke="#d9cfbd"/>
+    <text x="180" y="426" text-anchor="middle" fill="#173c32" font-family="Arial,sans-serif" font-size="20">1 kg · CONCEPT</text>
+    <text x="180" y="463" text-anchor="middle" fill="#8d8a7f" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">PURELY GOOD. SIMPLY FRESH.</text>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M442 434l53-21 54 21v65l-54 21-53-21z" fill="#fffdf5" stroke="#ded3c0" stroke-width="3"/>
+    <path d="M495 413l54 21-54 22-53-22z" fill="#fffef8"/>
+    <path d="M496 456l53-22v65l-54 21z" fill="#eee7d9"/>
+    <path d="M442 434l53 22v64l-53-21z" fill="#faf6eb"/>
+    <path d="M548 375l47-18 47 18v57l-47 18-47-18z" fill="#fffdf5" stroke="#ded3c0" stroke-width="3"/>
+    <path d="M595 357l47 18-47 19-47-19z" fill="#fffef8"/>
+    <path d="M595 394l47-19v57l-47 18z" fill="#eee7d9"/>
+    <path d="M548 375l47 19v56l-47-18z" fill="#faf6eb"/>
+    <path d="M615 438l38-15 38 15v46l-38 15-38-15z" fill="#fffdf5" stroke="#ded3c0" stroke-width="2"/>
+  </g>
+  <text x="360" y="588" text-anchor="middle" fill="#66746a" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">ILLUSTRATED CONCEPT · NOT FINAL PACKAGING</text>
+</svg>
